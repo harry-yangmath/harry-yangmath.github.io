@@ -6,20 +6,20 @@ author_profile: true
 redirect_from:
   - /courses
 ---
+
 {% include base_path %}
 
----
+## Courses Taught
 
-### Courses Taught
+### Adjunct Lecturer of Mathematics, CUNY Hunter College
 
-**Adjunct Lecturer of Mathematics** | CUNY Hunter College 
-*Spring 2027*
-* MATH 150 - Calculus I
+**Spring 2027**
+* MATH 150: Calculus I
 
-*Fall 2026*
-* MATH 12550 - Precalculus
+**Fall 2026**
+* MATH 12550: Precalculus with Workshop
 
+### Adjunct Lecturer of Mathematics, CUNY Borough of Manhattan Community College
 
-**Adjunct Lecturer of Mathematics** | CUNY Borough of Manhattan Community College *(Fall 2026)*
-* **Course:** MAT 157 - College Algebra
-
+**Fall 2026**
+* MAT 157: College Algebra
