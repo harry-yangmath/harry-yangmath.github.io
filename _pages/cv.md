@@ -49,7 +49,7 @@ redirect_from:
 **Hunter College, City University of New York**  
 *Adjunct Lecturer, Department of Mathematics & Statistics – New York, NY*  
 August 2026 – Present  
-- Serve as Instructor of Record for undergraduate mathematics courses including MATH 12550 (Precalculus)
+- Serve as Instructor of Record for undergraduate mathematics courses including MATH 12550 (Precalculus), MATH 150 (Calculus I)
 - Develop course syllabi, lesson plans, and instructional materials consistent with CUNY curricular standards and departmental assessment frameworks.
 - Design and grade exams and quizzes to evaluate procedural fluency, conceptual understanding, and quantitative reasoning skills.
 
