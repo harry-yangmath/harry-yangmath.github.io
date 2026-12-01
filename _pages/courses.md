@@ -13,12 +13,11 @@ redirect_from:
 ### Courses Taught
 
 **Adjunct Lecturer of Mathematics** | CUNY Hunter College 
-*(Spring 2027)*
-* **Course:** MATH 150 - Calculus I
+*Spring 2027 Courses*
+* MATH 150 - Calculus I
 
-
-*(Fall 2026)*
-* **Course:** MATH 12550 - Precalculus
+*Fall 2026 Courses*
+* MATH 12550 - Precalculus
 
 
 **Adjunct Lecturer of Mathematics** | CUNY Borough of Manhattan Community College *(Fall 2026)*
